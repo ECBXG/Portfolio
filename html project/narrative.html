@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Narrative Design | Elijah Blamires</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">Elijah Blamires</a>
+        <div class="nav-links">
+            <a href="index.html">Home &amp; Production</a>
+            <a href="level.html">Level Design</a>
+            <a href="narrative.html" class="active">Narrative Design</a>
+            <a href="sound.html">Sound Design</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="section-title">Narrative Design &amp; Creative Writing</h1>
+        <p class="section-desc">
+            Interactive branching RPG systems, in-game lore bibles, screenplays, and original fantasy &amp; mythological fiction.
+        </p>
+
+        <!-- Interactive Gamebook Demo -->
+        <h2 class="section-title">Interactive Sample: The Three Hoods (Branching RPG Gamebook)</h2>
+        <p class="section-desc">
+            Excerpt from my 28-page tabletop &amp; card-stat gamebook where the immortal <em>Entity</em> and <em>Figure</em> wager on three hooded warriors (Red, Green, and Blue) entering a monster-filled forest. Test a branching node below:
+        </p>
+
+        <div class="card" style="margin-bottom: 2.5rem;">
+            <div>
+                <div class="tag-row">
+                    <span class="tag">Branching Narrative</span>
+                    <span class="tag">28-Page Flowchart</span>
+                    <span class="tag">Tabletop RPG Mechanics</span>
+                </div>
+                <h3>Page 5: The Entity's Choice</h3>
+                <p>
+                    <strong>The Entity</strong> floats unseen above town as Willow (Blue Hood), Kamala (Red Hood), and Camie (Green Hood) prepare to enter the woods. The Figure has rigged the forest against them—how do you intervene?
+                </p>
+                <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                    <button type="button" class="choice-btn" onclick="setOutcome('hoods-outcome', 'Page 6 &rarr; You nudge the Hoods to buy Healing Potions &amp; Poison Oil first. Gear secured, they enter the woods and encounter the three Forest Guardians (Wolf, Vulture, and Snake).')">
+                        Guide them to shop for gear first (Page 6)
+                    </button>
+                    <button type="button" class="choice-btn" onclick="setOutcome('hoods-outcome', 'Page 21 &rarr; You push them straight into the forest at breakneck speed to reach the safe houses before noon—risking ambushes without supplies.')">
+                        Send them straight into the forest (Page 21)
+                    </button>
+                    <button type="button" class="choice-btn" onclick="setOutcome('hoods-outcome', 'Town Route &rarr; You trick them into staying inside the village walls, testing the hidden rules imposed by the sleeping World Creator.')">
+                        Trick them into staying in town
+                    </button>
+                </div>
+                <div id="hoods-outcome" class="outcome-box">
+                    <em>Select a narrative branch above to preview the story path.</em>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Lore & Scripts -->
+        <h2 class="section-title">Game Lore &amp; Screenplay Excerpts</h2>
+        <div class="grid-3">
+            <div class="card">
+                <div>
+                    <div class="tag-row">
+                        <span class="tag">Worldbuilding</span>
+                        <span class="tag">Sonarscape</span>
+                    </div>
+                    <h3>Sonarscape — Lore &amp; Voicelines</h3>
+                    <div class="story-excerpt"><strong>THE COMPANY:</strong> "The one that makes all your toys, games and weapons of war! Remember: PLAY HARD, WORK HARD! Only those in debt to the company are willing to dive into the forbidden cave system."
+
+<strong>SEA PEOPLE:</strong> "Scales and fins—they love to poke at Company submarines and dance after every hit, keeping score against the rival surface robots."
+
+<strong>TALKING MINES:</strong> "Left behind by the Company so long ago they went a little crazy. They love chatting with divers right before exploding: 'Boom boom boom... BOOM!'"
+
+<strong>SECRET ENDING TRANSMISSION:</strong>
+Mystery Voice 1: "Wait—is the Submarine connected to a transmission and recorded EVERYTHING?!"
+Mystery Voice 2: "End the connection. We will need to meet in person. See you around, General."</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <div class="tag-row">
+                        <span class="tag">Item Lore</span>
+                        <span class="tag">All I Got Is A Shield!</span>
+                    </div>
+                    <h3>Goblin Dungeon — Item Flavor Text</h3>
+                    <div class="story-excerpt"><strong>CHOCOLATE GOBLIN:</strong> "A sweet treat shaped like our goblin hero—rumored to boost morale before facing a room full of turrets."
+
+<strong>GREEN GAUNTLET:</strong> "Forged from cavern jade and stubborn goblin pride. Heavy enough to block a blast, shiny enough to distract a guard."
+
+<strong>GOBLIN GOLDEN &amp; DIAMOND STATUES:</strong> "Idols left behind by the richest dungeon bosses. 'This shield I found is stupid, but useful to make me rich!'"
+
+<strong>WINGED STATUE:</strong> "An ancient stone guardian watching over the lower halls—its eyes seem to follow anyone carrying too much loot."</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <div class="tag-row">
+                        <span class="tag">Screenplay</span>
+                        <span class="tag">Survival Horror</span>
+                    </div>
+                    <h3>The Power Plant — Horror Script</h3>
+                    <div class="story-excerpt"><strong>INT. POWER PLANT – IN GENERATOR ROOM – NIGHT</strong>
+
+<em>Sam checks the power cords as a deafening roar shakes the concrete walls. Outside, a 10-foot translucent beast with a blade for a left arm stalks the yard.</em>
+
+<strong>KIMMY (N.S.):</strong> "I will buy you some time with a distraction. I know how to avoid the beast at this point. Meet me with the kids at the exit."
+
+<em>Kimmy slams metal across the yard. The beast's glowing purple eyes snap toward the noise—proving it hunts purely by sound, not sight.</em>
+
+<strong>SAM (N.S.):</strong> <em>*whispering*</em> "Just a little bit more time... one more wire and this thing is back online."</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Short Stories -->
+        <h2 class="section-title">Original Short Fiction</h2>
+        <div class="grid-2">
+            <div class="card">
+                <div>
+                    <div class="tag-row">
+                        <span class="tag">Mythology</span>
+                        <span class="tag">Character Study</span>
+                    </div>
+                    <h3>The Child Who Is Blind from the Mountains</h3>
+                    <p>
+                        Raised in secret by Seheno the Gorgon of Might, Pantelis Oikos—the blind mortal son of Hephaestus—cannot see faces or colors, yet perceives the living souls and emotional bonds of gods and mortals alike. When a confrontation with Artemis and Aphrodite threatens his mother and a young huntress, Pantelis weaves a brand-new bond of spirit love that reshapes Olympus.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <div class="tag-row">
+                        <span class="tag">Ensemble Fantasy</span>
+                        <span class="tag">Time-Loop Meta</span>
+                    </div>
+                    <h3>The Final Stand (Revised)</h3>
+                    <div class="content-warning">
+                        Content Warning: Fantasy violence, genocide, and forced body transformation.
+                    </div>
+                    <p>
+                        Six champions from shattered dimensions—Edur the goblin, Layle the dwarven smith, Ash Steel the lich-mage, Timmy the forest elemental, Emila the demon, and Queen Falera the gorgon—unite at the castle bridge to break a cruel time loop and free the six innocent souls trapped inside the body-stealing Shadow.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <a class="BTN BTN-secondary" href="index.html">&larr; Back to Home</a>
+    </main>
+
+    <footer>
+        &copy; 2026 Elijah Blamires &bull; Game Design &amp; Production Portfolio
+    </footer>
+
+    <script>
+        function setOutcome(elementId, text) {
+            document.getElementById(elementId).innerHTML = text;
+        }
+    </script>
+</body>
+</html>
